@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "637985430770",
+    "project_id": "learn-app-fe14a",
+    "storage_bucket": "learn-app-fe14a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637985430770:android:8f0c495c44548df527446b",
+        "android_client_info": {
+          "package_name": "com.example.learn_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoXdxhNmjFRx1wi1s0EkW2v4UFSYfnIhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

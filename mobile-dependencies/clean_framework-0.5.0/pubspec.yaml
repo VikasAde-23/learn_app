@@ -1,0 +1,28 @@
+name: clean_framework
+description: Clean Architecture components library, inspired on the guidelines created by Uncle Bob.
+version: 0.5.0
+homepage: https://acmesoftware.com/
+repository: https://github.com/MattHamburger/clean_framework
+
+environment:
+  sdk: '>=2.12.0 <3.0.0'
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+
+  flutter_riverpod: ^0.14.0+3
+  equatable: ^2.0.2
+  http: ^1.0.0
+  meta: ^1.3.0
+  provider: ^5.0.0
+  connectivity_plus: ^6.1.5
+  flutter_secure_storage: ^9.2.2
+
+dev_dependencies:
+  test: ^1.16.2
+  mocktail: ^0.1.4
+
